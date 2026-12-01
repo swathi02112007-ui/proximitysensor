@@ -212,11 +212,11 @@ public class MainActivity extends AppCompatActivity
 
 ## When object is near using Android Phone
 
-<img width="1913" height="838" alt="image" src="https://github.com/user-attachments/assets/d823f745-4339-4f2c-afbe-f56490216026" />
+<img width="302" height="618" alt="image" src="https://github.com/user-attachments/assets/a931dd7a-8069-494c-ac6c-957ea63da802" />
 
 ## When object is far using Android Phone
 
-<img width="1912" height="858" alt="Screenshot 2026-12-01 104049" src="https://github.com/user-attachments/assets/5066d7dd-d28d-44f7-867d-f4cd46776173" />
+<img width="301" height="633" alt="image" src="https://github.com/user-attachments/assets/ce8415ed-ebb4-4054-b5b4-1b39c8f029c3" />
 
 ## RESULT
 Thus a Simple Android Application to display the details of proximity sensor using sensor manager in Android Studio is developed and executed successfully.
